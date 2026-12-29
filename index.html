@@ -3,16 +3,243 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fatcool Creator Tool</title>
-<style>body{font-family:system-ui,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.6;color:#111}nav a{margin-right:16px}</style>
+<title>Fatcool Creator Tool — Schedule and publish your own TikTok videos</title>
+<meta name="description" content="Fatcool Creator Tool is a desktop app that helps creators queue, schedule, and publish their own original videos to their own TikTok account using TikTok Login Kit and the Content Posting API, with full privacy controls.">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header><h1>Fatcool Creator Tool</h1><nav><a href="#privacy">Privacy</a><a href="#terms">Terms</a></nav></header>
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="index.html"><span class="logo">F</span> Fatcool Creator Tool</a>
+    <nav aria-label="Main">
+      <a href="#features">Features</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#screenshots">Screenshots</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+    </nav>
+  </div>
+</header>
+
 <main>
-<p>Fatcool Creator Tool helps creators prepare and publish their content.</p>
-<section id="privacy"><h2>Privacy Policy</h2><p>We only use account and content data needed to provide the tool, with the creator's authorisation. We do not sell personal data. Creators can revoke access through the connected platform at any time.</p></section>
-<section id="terms"><h2>Terms of Service</h2><p>By using Fatcool Creator Tool, you agree to use it lawfully, to publish only content you have the right to publish, and to comply with the rules of any connected platform.</p></section>
+<div class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Desktop app for creators</span>
+    <h1>Plan your videos once.<br>Publish them to <span class="accent">your own TikTok account</span> on schedule.</h1>
+    <p class="lead">Fatcool Creator Tool is a desktop application built by an independent creator in Indonesia. It helps you prepare your own original videos in a queue, write captions, choose a date and time, set privacy and interaction controls for every post, and publish through TikTok's official Login Kit and Content Posting API. Nothing is ever posted without your review and approval.</p>
+    <div class="cta">
+      <a class="btn primary" href="#how-it-works">See how it works</a>
+      <a class="btn" href="#screenshots">View screenshots</a>
+      <a class="btn" href="#contact">Request access</a>
+    </div>
+    <p class="note">Fatcool Creator Tool is an independent product. It is not affiliated with, endorsed by, or sponsored by TikTok or ByteDance. TikTok is a trademark of its respective owner.</p>
+    <figure class="shot">
+      <img src="assets/screenshot-dashboard.png" alt="Fatcool Creator Tool dashboard showing the upload queue, today's schedule, and upcoming videos" width="1280" height="800">
+    </figure>
+    <figcaption>The dashboard: your queue, today's schedule, and what is publishing next.</figcaption>
+  </div>
+</div>
+
+<section id="features">
+  <div class="wrap">
+    <h2>Features</h2>
+    <p class="sub">Everything in the app exists for one job: helping a creator publish their own videos to their own account, calmly and on time — with the creator in control of every post.</p>
+    <div class="grid">
+      <div class="card">
+        <div class="icon" aria-hidden="true">🔐</div>
+        <h3>Secure sign-in with TikTok Login Kit</h3>
+        <p>You connect your account through TikTok's official Login Kit (OAuth). You sign in on TikTok's own authorization page and approve exactly what the app may do.</p>
+        <ul>
+          <li>The app never sees or stores your TikTok password.</li>
+          <li>Access is limited to the scopes you approve.</li>
+          <li>You can disconnect at any time, in the app or in your TikTok settings.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="icon" aria-hidden="true">📤</div>
+        <h3>Publishing via the Content Posting API</h3>
+        <p>Videos are uploaded and published using TikTok's official Content Posting API — the same official route TikTok provides for creator tools. No unofficial automation, no browser bots, no password sharing.</p>
+        <ul>
+          <li>Direct post to your own account only.</li>
+          <li>Upload status is tracked until TikTok confirms the post.</li>
+          <li>Failed uploads stay in your queue so you can retry — never silently reposted.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="icon" aria-hidden="true">🗂️</div>
+        <h3>Upload queue</h3>
+        <p>Prepare a batch of videos in one sitting instead of uploading one by one from your phone. Each queue item keeps its own video file, caption, hashtags, and settings.</p>
+        <ul>
+          <li>Drag videos in, reorder them, edit captions anytime before publishing.</li>
+          <li>Drafts stay on your computer until you schedule or publish them.</li>
+          <li>Clear status for every item: draft, scheduled, uploading, published, or failed.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="icon" aria-hidden="true">🗓️</div>
+        <h3>Scheduler</h3>
+        <p>Assign each video a date and time so your posting rhythm stays consistent — for example morning, midday, and afternoon slots — even on busy days.</p>
+        <ul>
+          <li>Calendar view with your timezone (for example Asia/Jakarta, WIB).</li>
+          <li>Reschedule or cancel any item before it publishes.</li>
+          <li>A schedule is a plan you control, not a promise of views or growth.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="icon" aria-hidden="true">👁️</div>
+        <h3>Privacy controls for every video</h3>
+        <p>Before anything is published, you choose who can watch and who can interact. The options shown are the ones TikTok reports for your account, so the app never offers a setting your account does not allow.</p>
+        <ul>
+          <li>Privacy level: Public, Friends, or Only me (private).</li>
+          <li>Toggles for comments, Duet, and Stitch.</li>
+          <li>Commercial-content disclosure when a video promotes a brand, product, or service.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="icon" aria-hidden="true">✍️</div>
+        <h3>Captions, hashtags &amp; review</h3>
+        <p>Write the caption and hashtags next to the video preview, then review everything on one confirmation screen before publishing.</p>
+        <ul>
+          <li>Character guidance so captions fit TikTok's limits.</li>
+          <li>A final checklist: account, caption, privacy, disclosure.</li>
+          <li>You press Publish. The app does not post behind your back.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="how-it-works">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <p class="sub">Five steps, all under your control. The app only ever acts on the account you connected, and only with the videos you added.</p>
+    <div class="steps">
+      <div class="step">
+        <h3>Connect your account</h3>
+        <p>Click “Connect TikTok” and sign in through TikTok Login Kit. Approve the requested permissions on TikTok's page. No password is ever typed into this app.</p>
+      </div>
+      <div class="step">
+        <h3>Add your videos</h3>
+        <p>Drop your own finished video files into the queue and write a caption and hashtags for each one. Drafts are stored locally on your computer.</p>
+      </div>
+      <div class="step">
+        <h3>Set privacy &amp; interactions</h3>
+        <p>Choose Public, Friends, or Only me, and whether comments, Duet, and Stitch are allowed. Mark commercial content honestly when it applies.</p>
+      </div>
+      <div class="step">
+        <h3>Schedule or publish now</h3>
+        <p>Pick a date and time in your timezone, or publish immediately. Review the confirmation screen, then confirm.</p>
+      </div>
+      <div class="step">
+        <h3>Track the result</h3>
+        <p>The app uploads through the Content Posting API and shows the status until TikTok confirms the post. You can edit or delete the post in TikTok at any time.</p>
+      </div>
+    </div>
+    <div class="callout" style="margin-top:34px">
+      <h3>What this app does not do</h3>
+      <p style="color:var(--muted);margin-bottom:0">Fatcool Creator Tool does not buy or fake followers, views, likes, or comments. It does not scrape TikTok, download other people's videos, post to accounts you do not own, or automate engagement. It does not guarantee reach, followers, or income. It is a planning and publishing tool for your own original content, used within TikTok's Terms of Service and Community Guidelines.</p>
+    </div>
+  </div>
+</section>
+
+<section id="screenshots">
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <p class="sub">A look at the main screens of the desktop app.</p>
+    <div class="shots">
+      <figure>
+        <div class="shot"><img src="assets/screenshot-dashboard.png" alt="Dashboard with queue counts and upcoming scheduled videos" width="1280" height="800" loading="lazy"></div>
+        <figcaption><strong>Dashboard.</strong> Queue size, today's schedule, and upcoming posts at a glance.</figcaption>
+      </figure>
+      <figure>
+        <div class="shot"><img src="assets/screenshot-scheduler.png" alt="Scheduler calendar with a selected video, date, time, and timezone" width="1280" height="800" loading="lazy"></div>
+        <figcaption><strong>Scheduler.</strong> Pick a date and time for each video, in your own timezone.</figcaption>
+      </figure>
+      <figure>
+        <div class="shot"><img src="assets/screenshot-publish-settings.png" alt="Publish settings with privacy level choices and comment, Duet, and Stitch toggles" width="1280" height="800" loading="lazy"></div>
+        <figcaption><strong>Publish settings.</strong> Privacy level and interaction controls, reviewed before every post.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="faq">
+  <div class="wrap">
+    <h2>Frequently asked questions</h2>
+    <p class="sub">Honest answers about what the app is and how it uses TikTok's official APIs.</p>
+
+    <details>
+      <summary>Who is Fatcool Creator Tool for?</summary>
+      <p>Individual creators who publish their own original videos on a regular schedule — for example a daily educational, storytelling, or hobby series — and who prefer preparing uploads on a desktop computer instead of one by one on a phone.</p>
+    </details>
+    <details>
+      <summary>How does sign-in work? Do you store my password?</summary>
+      <p>No. Sign-in uses TikTok Login Kit (OAuth). You authenticate on TikTok's own page and approve the permissions. The app receives an access token, never your password, and the token is stored locally on your device. You can revoke access at any time in your TikTok account settings or by disconnecting inside the app.</p>
+    </details>
+    <details>
+      <summary>How are videos published?</summary>
+      <p>Through TikTok's official Content Posting API. The app first asks TikTok for your creator information (such as the privacy levels and interaction settings available to your account), shows you those exact options, and only uploads after you confirm. Upload progress and the final publish status are shown in the queue.</p>
+    </details>
+    <details>
+      <summary>Can I choose who sees each video?</summary>
+      <p>Yes. For every video you choose the privacy level — Public, Friends, or Only me — plus whether comments, Duet, and Stitch are allowed. If your account restricts any of these, the app reflects TikTok's restrictions instead of overriding them.</p>
+    </details>
+    <details>
+      <summary>What if my video is sponsored or promotes a product?</summary>
+      <p>You must disclose it. The publish screen includes TikTok's commercial-content disclosure, and our Terms of Service require you to use it whenever a video promotes a brand, product, or service, in line with TikTok's branded-content rules and applicable advertising law.</p>
+    </details>
+    <details>
+      <summary>Where are my videos and data stored?</summary>
+      <p>Drafts, captions, and schedules are stored locally on your computer. A video file leaves your device only when you publish it, and it goes directly to TikTok through the official API. We do not sell personal data and this website uses no advertising trackers. See the <a href="privacy.html">Privacy Policy</a> for details.</p>
+    </details>
+    <details>
+      <summary>Does the app guarantee more followers or views?</summary>
+      <p>No, and be careful with any tool that promises that. This app only helps you publish consistently and with the right settings. Growth depends on your content and your audience.</p>
+    </details>
+    <details>
+      <summary>Is Fatcool Creator Tool affiliated with TikTok?</summary>
+      <p>No. It is an independent tool built by a creator, using TikTok's public developer APIs (Login Kit and the Content Posting API) under TikTok's developer terms. It is not affiliated with, endorsed by, or sponsored by TikTok or ByteDance.</p>
+    </details>
+    <details>
+      <summary>How can I get the app?</summary>
+      <p>The app is currently in limited use while it goes through platform review. If you are a creator interested in trying it, contact us through the <a href="#contact">contact section</a> below and tell us about your channel.</p>
+    </details>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p class="sub">Questions about the app, access requests, privacy questions, or support — reach the developer through the project's GitHub page:</p>
+    <div class="callout">
+      <h3>Fatcool Creator Tool</h3>
+      <p style="color:var(--muted)">Developer: fatcool (independent creator, Indonesia)<br>
+      Project &amp; support: <a href="https://github.com/fatcoolxx1/fatcool-creator-tool/issues">github.com/fatcoolxx1/fatcool-creator-tool/issues</a><br>
+      Privacy questions: please open an issue titled “Privacy” at the link above, or see the <a href="privacy.html">Privacy Policy</a>.</p>
+      <p style="color:var(--muted);margin-bottom:0">We aim to reply within a few business days. Please never send your TikTok password to us — we will never ask for it.</p>
+    </div>
+  </div>
+</section>
 </main>
-<footer><p>Contact: fatcoolxx1@gmail.com</p></footer>
+
+<footer class="site">
+  <div class="wrap foot">
+    <div>
+      <a class="brand" href="index.html"><span class="logo">F</span> Fatcool Creator Tool</a>
+      <p>© 2026 Fatcool Creator Tool. A desktop scheduling and publishing tool for creators' own videos.<br>
+      Not affiliated with, endorsed by, or sponsored by TikTok or ByteDance.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="#features">Features</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+    </nav>
+  </div>
+</footer>
 </body>
 </html>
